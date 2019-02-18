@@ -6,7 +6,11 @@ dataset shift vs. catastrophic forgetfulness.
 natural (a-parametric) history summarisation.
 
 We are a group of 4 CS MSc students from Oxford, UK-
+
 Arnaud Yoh Massenet-Oshima     Github: Email:
+
 Paul-Ambroise Duquenne         Github: Email: 
+
 Pierre Alexandre               Github: Email:
+
 Guy Rom                        Github:guyrom27 Email:guy.rome@gmail.com
